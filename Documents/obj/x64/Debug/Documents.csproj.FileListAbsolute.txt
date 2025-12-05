@@ -1,0 +1,12 @@
+D:\VS Projects\Documents\bin\x64\Debug\Documents.exe.config
+D:\VS Projects\Documents\bin\x64\Debug\Documents.exe
+D:\VS Projects\Documents\bin\x64\Debug\Documents.pdb
+D:\VS Projects\Documents\obj\x64\Debug\Documents.csproj.AssemblyReference.cache
+D:\VS Projects\Documents\obj\x64\Debug\Documents.Form1.resources
+D:\VS Projects\Documents\obj\x64\Debug\Documents.Properties.Resources.resources
+D:\VS Projects\Documents\obj\x64\Debug\Documents.csproj.GenerateResource.cache
+D:\VS Projects\Documents\obj\x64\Debug\Documents.csproj.CoreCompileInputs.cache
+D:\VS Projects\Documents\obj\x64\Debug\Documents.exe
+D:\VS Projects\Documents\obj\x64\Debug\Documents.pdb
+D:\VS Projects\Documents\obj\x64\Debug\Documents.exe.config
+D:\VS Projects\Documents\obj\x64\Debug\Documents.Form2.resources
